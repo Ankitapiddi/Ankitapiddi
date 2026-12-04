@@ -5,10 +5,15 @@
   <img src="https://komarev.com/ghpvc/?username=ankitapiddi&label=Profile%20views&color=0e75b6&style=flat" alt="ankitapiddi" />
 </p>
 
-- 💻 **Core Stack:** Java (Core & Advanced), Spring Boot, RESTful APIs, SQL (MySQL, PostgreSQL, Oracle PL/SQL)
-- 🧪 **Test Automation:** Python, Selenium, Pytest (End-to-End UI & Functional Testing)
-- 🌱 **Currently focusing on:** Backend API design, relational databases, and open-source contributions
-- 📫 **Reach me at:** **nabiaegi@gmail.com**
+- 🔭 I’m currently working on **Java Backend APIs (Spring Boot) & End-to-End Test Automation (Selenium/Python)**
+
+- 🌱 I’m currently learning **Backend API architecture, relational database design, and open-source workflows**
+
+- 👯 I’m looking to collaborate on **Java, Spring Boot, SQL, and QA Automation projects**
+
+- 💬 Ask me about **Core Java, Spring Boot, SQL (MySQL, PostgreSQL, Oracle PL/SQL), and Selenium**
+
+- 📫 How to reach me **nabiaegi@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -60,3 +65,7 @@
 <p>
   <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ankitapiddi&" alt="ankitapiddi" />
 </p>
+
+<!--
+**Ankitapiddi/Ankitapiddi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+-->
